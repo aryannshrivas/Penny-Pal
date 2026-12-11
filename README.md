@@ -1,3 +1,4 @@
+<img width="1280" height="661" alt="WhatsApp Image 2026-12-11 at 03 55 58" src="https://github.com/user-attachments/assets/011ef768-df06-42c6-a2fc-26fa138ad0e5" />
 # Penny Pal 💰
 
 A personal finance and expense tracking application built with Flutter.
